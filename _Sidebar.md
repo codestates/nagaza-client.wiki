@@ -1,7 +1,6 @@
   * [홈](https://github.com/codestates/nagaza-client/wiki/Home)
 
   *  팀
-    
      * [SR 요구사항](https://github.com/codestates/nagaza-client/wiki/Requirements)
      * [SR 요구사항](https://github.com/codestates/nagaza-client/wiki/Requirements)
 
