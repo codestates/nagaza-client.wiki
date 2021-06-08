@@ -1,4 +1,4 @@
-  * [프로젝트 소개](https://github.com/codestates/nagaza-client/wiki/Home)
+  * [프로젝트 소개](https://github.com/codestates/nagaza-client/wiki/Introduction)
 
   *  팀
      * [팀원 소개 및 작업](https://github.com/codestates/nagaza-client/wiki/%E2%9C%8F%EF%B8%8F)
