@@ -1,5 +1,6 @@
-  * [Home](https://github.com/codestates/nagaza-client/wiki/Home)
-  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [홈](https://github.com/codestates/nagaza-client/wiki/Home)
+  *  팀
+  * [Requirements](https://github.com/codestates/nagaza-client/wiki/Requirements)
   * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
