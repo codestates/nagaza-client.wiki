@@ -30,4 +30,4 @@ recommended
 ### v12.18.2
 
 # NPM version 
-### v6.14.5
+### v7.11.2
