@@ -1,1 +1,11 @@
-Welcome to the nagaza-client wiki!
+# 프로젝트 소개:
+---
+
+## LOGO DESIGN
+
+
+## ABOUT
+---
+
+
+번개처럼 쉽고 빠르게 운동메이트를 매칭하고 싶나요?
