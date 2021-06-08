@@ -2,8 +2,8 @@
 
   *  팀
     
-    * [SR 요구사항](https://github.com/codestates/nagaza-client/wiki/Requirements)
-    * [SR 요구사항](https://github.com/codestates/nagaza-client/wiki/Requirements)
+     * [SR 요구사항](https://github.com/codestates/nagaza-client/wiki/Requirements)
+     * [SR 요구사항](https://github.com/codestates/nagaza-client/wiki/Requirements)
 
   * 기획
     * [SR 요구사항](https://github.com/codestates/nagaza-client/wiki/Requirements)
