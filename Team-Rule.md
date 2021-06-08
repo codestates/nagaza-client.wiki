@@ -2,6 +2,7 @@
 
 ## Pull Request 형식
 - [Client, Server] / #88 / edit: readme
+- 파트 / #PR번호 / edit: ${바꾼 것}
 
 ## Commit message 형식 
 - [title] / body
