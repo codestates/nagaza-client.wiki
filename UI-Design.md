@@ -62,3 +62,6 @@ $-primary color-900: #0B0F18;
 
 
 `border-radius : 10%;`
+
+### 기본 폰트
+`배달의 민족`
