@@ -1,18 +1,16 @@
 # NAGAZA(나가자)
 # 프로젝트 소개
 ---
-동네에서 같이 땀흘릴 사람? 일단 나가자!
+번개처럼 쉽고 빠르게 운동메이트를 매칭하고 싶나요?
+동네에서 같이 땀흘릴 사람? 
+일단 나가자!
 NAGAZA에서 내 주변 운동메이트들과 즐겁게 운동모임을 만들 수 있습니다.
+선호운동과 위치정보를 이용해서 빠르게 모임에 참여할 수 있습니다.
+이를 통해 동호회처럼 무거운 모임이 아니라 가볍고, 빠르게, 함께 운동할 수 있습니다.
 지금 당장 동네에 숨어있는 나만의 운동메이트를 찾으세요!
 
 ## LOGO DESIGN
 
-
-## ABOUT
----
-번개처럼 쉽고 빠르게 운동메이트를 매칭하고 싶나요?
-저희 서비스는 선호운동과 위치정보를 이용해서 빠르게 그룹에 참여할 수 있습니다.
-이를 통해 동호회처럼 무거운 모임이 아니라 번개처럼 운동메이트들과 간단하게 운동할 수 있습니다.
 
     
 
@@ -27,9 +25,13 @@ NAGAZA에서 내 주변 운동메이트들과 즐겁게 운동모임을 만들 �
 ![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=React&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-REACT-blue?style=for-the-badge&logo=&link=본인주소)
 
 
+
+![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=Redux&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-REDUX-purple?style=for-the-badge&logo=&link=본인주소)
+
+
 ## BACK-END
 
-![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=t&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-NodeJS-green?style=for-the-badge&logo=nodejs&link=본인주소)
+![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=t&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-node-green?style=for-the-badge&logo=nodejs&link=본인주소)
 
 
 
