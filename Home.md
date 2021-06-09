@@ -34,10 +34,10 @@ NAGAZA에서 내 주변 운동메이트들과 즐겁게 운동모임을 만들 �
 ![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=t&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-node-green?style=for-the-badge&logo=nodejs&link=본인주소)
 
 
-![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=t&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-node-green?style=for-the-badge&logo=sequelize&link=본인주소)
+![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=t&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-Sequelize-green?style=for-the-badge&logo=t&link=본인주소)
 
 
-![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=MySQL&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-REACT-blue?style=for-the-badge&logo=MySQLlink=본인주소)
+![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=#4479A1&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-MySQL-blue?style=for-the-badge&logo=t&=본인주소)
 
 
-![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=Express&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-REACT-blue?style=for-the-badge&logo=Expresslink=본인주소)
+![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=Express&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-Express-blue?style=for-the-badge&logo=#000000&link=본인주소)
