@@ -31,7 +31,7 @@ NAGAZA에서 내 주변 운동메이트들과 즐겁게 운동모임을 만들 �
 
 ## BACK-END
 
-![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=Node&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-node-green?style=for-the-badge&logo=nodejs&link=본인주소)
+![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=Node.js&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-node-green?style=for-the-badge&logo=nodejs&link=본인주소)
 
 
 ![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=t&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-Sequelize-green?style=for-the-badge&logo=t&link=본인주소)
