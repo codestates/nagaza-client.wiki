@@ -46,6 +46,19 @@ $-primary color-900: #0B0F18;
 2.4rem
 3.6rem
 ```
+
 ### 기본 패딩값
+
+
 `left-padding : 1.8rem;`
 `upper-padding : 1.8rem;`
+
+### 기본 마진값
+
+
+`bottom-padding : 1.8rem;`
+
+### border-radius
+
+
+`border-radius : 10%;`
