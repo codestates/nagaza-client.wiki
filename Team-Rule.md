@@ -28,7 +28,7 @@
 recommended
 
 # Node version:
-### v12.18.2
+### v14.16.0
 
 # NPM version 
 ### v7.11.2
