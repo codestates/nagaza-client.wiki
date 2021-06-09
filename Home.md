@@ -29,6 +29,17 @@ NAGAZA에서 내 주변 운동메이트들과 즐겁게 운동모임을 만들 �
 ![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=Redux&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-REDUX-purple?style=for-the-badge&logo=&link=본인주소)
 
 
+![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=kakao&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-kakao-grey?style=for-the-badge&logo=&link=본인주소)
+
+
+![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=HTML&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-HTML-pink?style=for-the-badge&logo=&link=본인주소)
+
+
+![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=CSS3&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-CSS3-red?style=for-the-badge&logo=&link=본인주소)
+
+![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=Axios&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-axios-black?style=for-the-badge&logo=&link=본인주소)
+
+
 ## BACK-END
 
 ![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=NODE&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-node-green?style=for-the-badge&logo=nodejs&link=본인주소)
