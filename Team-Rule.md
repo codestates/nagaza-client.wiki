@@ -1,4 +1,14 @@
 # Team Rules:
+## 한사랑코딩회 생활규칙 
+* 1. 1시간 10분 작업시간, 10분은 휴식시간 (예시)
+
+* 2. 
+
+* 3. 
+
+* 4.
+
+* 5. 
 
 ## Pull Request 형식
 - [Client, Server] / #88 / edit: readme
@@ -25,7 +35,9 @@
 - ClientSide
 
 ## lint -
-recommended
+- 들여쓰기 규칙 : 항상 4번의 띄어쓰기 하지 않으면 err,
+- 선언하고 사용하지않는 변수 : 항상 err,
+- 세미콜론 사용규칙 : 실행문 끝에 항상 붙이지 않으면 err,
 
 # Node version:
 ### v16.1.0
