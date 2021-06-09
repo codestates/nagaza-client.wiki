@@ -31,3 +31,18 @@ $-primary color-700: #364C76;
 $-primary color-800: #1B263B; 
 $-primary color-900: #0B0F18; 
 ```
+
+### 폰트 사이즈
+![image](https://user-images.githubusercontent.com/74225210/121301027-90cf8900-c932-11eb-8fe6-e48b3d654eb0.png)
+
+
+
+반응형 웹을 위해서 10px = 1rem으로 바꿔서 적용한다.
+```
+1.2rem
+1.4rem
+1.6rem
+1.8rem
+2.4rem
+3.6rem
+```
