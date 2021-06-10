@@ -39,12 +39,15 @@ $-primary color-900: #0B0F18;
 
 반응형 웹을 위해서 10px = 1rem으로 바꿔서 적용한다.
 ```
-1.2rem
-1.4rem
-1.6rem
-1.8rem
-2.4rem
-3.6rem
+1.2rem plane text3
+1.4rem plane text2
+1.6rem plane text1
+1.8rem Header3
+2.4rem Header2
+3.6rem Header1
+4.8rem Highlight text3
+6.0rem Highlight text2
+9.6rem Highlight text1
 ```
 
 ### 기본 패딩값
