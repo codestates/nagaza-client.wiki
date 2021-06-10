@@ -1,6 +1,8 @@
 # NAGAZA(나가자)
 # 프로젝트 소개
 ---
+![image](https://user-images.githubusercontent.com/74225210/121468358-a063d600-c9f5-11eb-8ea8-3f94bd892cb2.png)
+
 번개처럼 쉽고 빠르게 운동메이트를 매칭하고 싶나요?
 동네에서 같이 땀흘릴 사람? 
 일단 나가자!
