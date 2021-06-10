@@ -38,7 +38,7 @@ NAGAZA에서 내 주변 운동메이트들과 즐겁게 운동모임을 만들 �
 
 * 서버와 통신하기 위한 Axios
 
-![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=HTML5&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-HTML-pink?style=for-the-badge&logo=&link=본인주소)
+![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=HTML5&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-HTML5-pink?style=for-the-badge&logo=&link=본인주소)
 
 ![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=CSS3&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-CSS3-red?style=for-the-badge&logo=&link=본인주소)
 
