@@ -46,13 +46,22 @@ NAGAZA에서 내 주변 운동메이트들과 즐겁게 운동모임을 만들 �
 
 ## BACK-END
 
-![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=NODE&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-node-green?style=for-the-badge&logo=nodejs&link=본인주소)
+![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=NODE&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-node.js-green?style=for-the-badge&logo=nodejs&link=본인주소)
 
+* 서버의 전반적인 구축, 실행 및 관리(fs, https, console, cli, etc...)
 
 ![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=t&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-Sequelize-orange?style=for-the-badge&logo=t&link=본인주소)
 
+* DB 모델 정의, JS - MYSQL 연결 및 수정
 
 ![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=MySQL&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-MySQL-blue?style=for-the-badge&logo=t&=본인주소)
 
+* 관리형 DB 설정, 정보 저장 및 서버와의 연결
 
 ![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=Express&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-Express-white?style=for-the-badge&logo=#000000&link=본인주소)
+
+* URL, 메소드에 따른 컨트롤러 연결 및 session, CORS 설정, 서버 생성
+
+![LinkedIn Badge](http://img.shields.io/badge/-BACK-grey?style=for-the-badge&logo=Axios&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-axios-black?style=for-the-badge&logo=&link=본인주소)
+
+* 카카오, 구글 등 소셜 로그인 시 필요한 요청 전송 및 응답 반환
