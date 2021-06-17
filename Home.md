@@ -43,7 +43,6 @@ NAGAZA에서 내 주변 운동메이트들과 즐겁게 운동모임을 만들 �
 
 * 생산성, 유지보수를 위한 React
 
-![LinkedIn Badge](http://img.shields.io/badge/-FRONT-grey?style=for-the-badge&logo=Redux&link=본인주소)![LinkedIn Badge](http://img.shields.io/badge/-REDUX-purple?style=for-the-badge&logo=&link=본인주소)
 
 * 위치값을 주소로 변환, 지도 가져오기, 지도에 핀포인트 생성 등을 위한 Kakao Map API
 
