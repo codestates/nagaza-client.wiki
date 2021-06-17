@@ -1,47 +1,45 @@
 ## Database Schema
-![데이터베이스스키마](https://user-images.githubusercontent.com/74225210/121212595-7953ba00-c8b8-11eb-93d5-d79303183463.png)
+![데이터베이스스키마](https://user-images.githubusercontent.com/71033487/122416081-69785c00-cfc3-11eb-8804-e8888bcafe57.png)
 
 
 ## Schematic Code
 ```javascript
-Table user as U {
+Table users {
   id int [pk, increment] // auto-increment
   username varchar
   email varchar
   password varchar
+  social boolean
+  social_id int
   age int
   gender varchar
-  location_id int [ref: > location.id]
-  preference int [ref: > category.id]
-  group_id int [ref: > group.id]
+  location varchar
 }
 
-Table category {
+Table category_user {
+  user_id int [ref: > users.id]
+  category_id int [ref: > categories.id]
+}
+
+Table categories {
   id int [pk, increment]
   name varchar
 }
  
 Table group_user {
-  id int [pk, increment]
-  group_id int [ref: > group.id]
-  user_id int [ref: > U.id]
+  group_id int [ref: > groups.id]
+  user_id int [ref: > users.id]
 }
 
-Table group {
+Table groups {
   id int [pk, increment]
   name varchar
-  admin int [ref: > U.id]
+  admin int [ref: > users.id]
   description varchar
-  category_id int [ref: > category.id] // inline relationship (many-to-one)
-  location_id int [ref: > location.id]
-  start_date datetime
-  end_date datetime
-}
-
-Table location {
-  id int [pk, increment]
-  longitude varchar
-  latitude varchar
-  level int
+  category_id int [ref: > categories.id] // inline relationship (many-to-one)
+  location varchar
+  start_time string
+  end_time string
+  date string
 }
 ```
