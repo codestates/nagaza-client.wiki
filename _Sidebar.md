@@ -17,7 +17,7 @@
   * 팀원 KPT 회고록
     * [김형주]- 링크를 기입해주세요.
     * [조양권]- 링크를 기입해주세요.
-    * [조정현]- 링크를 기입해주세요.
+    * [조정현](https://github.com/codestates/nagaza-client/wiki/%EC%A1%B0%EC%A0%95%ED%98%84-KPT-%ED%9A%8C%EA%B3%A0)
     * [김혜현]- 링크를 기입해주세요.
   * [SideBar Guide Reference](https://www.npmjs.com/package/github-wiki-sidebar)
 
