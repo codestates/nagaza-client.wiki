@@ -15,9 +15,9 @@
   * [기술 레퍼런스](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 
   * 팀원 KPT 회고록
-    * [김형주]- 링크를 기입해주세요.
-    * [조양권]- 링크를 기입해주세요.
+    * [김형주]()
+    * [조양권](https://github.com/codestates/nagaza-client/wiki/%EC%A1%B0%EC%96%91%EA%B6%8C-KPT-%ED%9A%8C%EA%B3%A0)
     * [조정현](https://github.com/codestates/nagaza-client/wiki/%EC%A1%B0%EC%A0%95%ED%98%84-KPT-%ED%9A%8C%EA%B3%A0)
-    * [김혜현]- 링크를 기입해주세요.
+    * [김혜현]()
   * [SideBar Guide Reference](https://www.npmjs.com/package/github-wiki-sidebar)
 
