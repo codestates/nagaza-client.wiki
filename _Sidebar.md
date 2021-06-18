@@ -18,6 +18,6 @@
     * [김형주](https://github.com/codestates/nagaza-client/wiki/%EA%B9%80%ED%98%95%EC%A3%BC-KPT-%ED%9A%8C%EA%B3%A0)
     * [조양권](https://github.com/codestates/nagaza-client/wiki/%EC%A1%B0%EC%96%91%EA%B6%8C-KPT-%ED%9A%8C%EA%B3%A0)
     * [조정현](https://github.com/codestates/nagaza-client/wiki/%EC%A1%B0%EC%A0%95%ED%98%84-KPT-%ED%9A%8C%EA%B3%A0)
-    * [김혜현]()
+    * [김혜현](https://github.com/codestates/nagaza-client/wiki/%EA%B9%80%ED%98%9C%ED%98%84-KPT-%ED%9A%8C%EA%B3%A0)
   * [SideBar Guide Reference](https://www.npmjs.com/package/github-wiki-sidebar)
 
