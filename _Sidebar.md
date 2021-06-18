@@ -14,6 +14,10 @@
 
   * [기술 레퍼런스](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 
-
+  * 팀원 KPT 회고록
+    * [김형주]- 링크를 기입해주세요.
+    * [조양권]- 링크를 기입해주세요.
+    * [조정현]- 링크를 기입해주세요.
+    * [김혜현]- 링크를 기입해주세요.
   * [SideBar Guide Reference](https://www.npmjs.com/package/github-wiki-sidebar)
 
