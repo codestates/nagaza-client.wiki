@@ -1,4 +1,7 @@
 # NAGAZA(나가자)
+# 링크
+server 👉 [github.com/codestates/nagaza-server](github.com/codestates/nagaza-server)
+
 # 프로젝트 소개
 ---
 ![image](https://user-images.githubusercontent.com/74225210/121468358-a063d600-c9f5-11eb-8ea8-3f94bd892cb2.png)
